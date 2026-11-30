@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Shrikant Subhash Kudale&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 8058, Total PRs: 6, Total Issues: 0, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  : 8050, Total PRs: 6, Total Issues: 0, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 202.67793384950298;
+        stroke-dashoffset: 202.6788078446651;
       }
     }
   
